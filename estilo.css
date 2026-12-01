@@ -271,6 +271,65 @@ h1 {
 
 .botao:hover { background: #78bbff; }
 
+.teste {
+  margin-top: 1.2rem;
+  background: rgba(16, 25, 44, 0.78);
+  border: 1px solid var(--linha);
+  border-radius: 22px;
+  padding: 1.3rem 1.35rem 0.4rem;
+}
+
+.teste h2 {
+  margin: 1.35rem 0 0.45rem;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--azul);
+}
+
+.teste h2:first-child { margin-top: 0; }
+
+.teste p { margin: 0.55rem 0 0; }
+
+.passos {
+  margin: 0.9rem 0 1rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: passo;
+}
+
+.passos li {
+  counter-increment: passo;
+  margin-top: 0.85rem;
+  padding: 0.9rem 1rem 1rem;
+  background: rgba(7, 12, 22, 0.45);
+  border: 1px solid var(--linha);
+  border-radius: 16px;
+}
+
+.passos li::before {
+  content: counter(passo);
+  display: inline-grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-right: 0.55rem;
+  border-radius: 999px;
+  background: var(--azul-fundo);
+  color: #d7ebff;
+  font-size: 0.86rem;
+  font-weight: 680;
+}
+
+.passos strong { font-weight: 680; }
+
+.passos p {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+}
+
+.passos .botao { margin-top: 0.7rem; }
+
 code {
   color: #d5e8ff;
   font-size: 0.92em;
